@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>watch</title>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header class="header">
+   
+   <section class="flex">
+
+      <a href="home.html" class="logo">AchieveU</a>
+
+      <form action="search.html" method="post" class="search-form">
+         <input type="text" name="search_box" required placeholder="search courses..." maxlength="100">
+         <button type="submit" class="fas fa-search"></button>
+      </form>
+
+      <div class="icons">
+         <div id="menu-btn" class="fas fa-bars"></div>
+         <div id="search-btn" class="fas fa-search"></div>
+         <div id="user-btn" class="fas fa-user"></div>
+         <div id="toggle-btn" class="fas fa-sun"></div>
+      </div>
+
+      <div class="profile">
+         <img src="images/newpic-1.jpeg" class="circle-image" alt="">
+         <h3 class="name">Anika</h3>
+         <p class="role">Student</p>
+         <a href="profile.html" class="btn">View Profile</a>
+         <div class="flex-btn">
+            <a href="login.html" class="option-btn">Login</a>
+            <a href="register.html" class="option-btn">Register</a>
+         </div>
+      </div>
+
+   </section>
+
+</header>   
+
+<div class="side-bar">
+
+   <div id="close-btn">
+      <i class="fas fa-times"></i>
+   </div>
+
+   <div class="profile">
+      <img src="images/newpic-1.jpeg" class="circle-image" alt="">
+      <h3 class="name">Anika</h3>
+      <p class="role">Student</p>
+      <a href="profile.html" class="btn">View Profile</a>
+   </div>
+
+   <nav class="navbar">
+      <a href="./index.html"><i class="fas fa-home"></i><span>Home</span></a>
+      <a href="about.html"><i class="fas fa-question"></i><span>About</span></a>
+      <a href="courses.html"><i class="fas fa-graduation-cap"></i><span>Courses</span></a>
+      <a href="teachers.html"><i class="fas fa-chalkboard-user"></i><span>Teachers</span></a>
+      <a href="contact.html"><i class="fas fa-headset"></i><span>Contact Us</span></a>
+   </nav>
+
+</div>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-1.mp4" controls poster="images/thumb-1.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete HTML Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>21-10-2022</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>1208 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-2.jpg" alt="">
+         <div>
+            <h3>Monica</h3>
+               <span>21-10-2022</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">52 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-2.mp4" controls poster="images/thumb-2.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete CSS Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>18-08-2021</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>1628 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-3.jpg" alt="">
+         <div>
+            <h3>Himanshu</h3>
+               <span>18-08-2021</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">41 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2021</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2021</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2021</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-3.mp4" controls poster="images/thumb-3.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete JS Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>11-05-2024</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>1099 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-4.jpg" alt="">
+         <div>
+            <h3>Vivek</h3>
+               <span>11-05-2024</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">30 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2025</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2025</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-4.mp4" controls poster="images/thumb-4.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete Bootstrap Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>24-01-2020</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>1708 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-5.jpg" alt="">
+         <div>
+            <h3>Palak</h3>
+               <span>24-01-2020</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">59 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2021</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2021</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2022</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2021</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-5.mp4" controls poster="images/thumb-5.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete JQuery Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>08-10-2023</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>956 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-6.jpg" alt="">
+         <div>
+            <h3>Akhil</h3>
+               <span>08-10-2023</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">29 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-6.mp4" controls poster="images/thumb-6.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete SASS Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>12-10-2022</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>1108 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-7.jpg" alt="">
+         <div>
+            <h3>Nandani</h3>
+               <span>12-10-2022</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">39 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-7.mp4" controls poster="images/thumb-7.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete PHP Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>09-11-2022</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>908 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-8.jpg" alt="">
+         <div>
+            <h3>Krishna</h3>
+               <span>09-11-2022</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">42 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-8.mp4" controls poster="images/thumb-8.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete MySQL Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>21-01-2021</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>1268 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-9.jpg" alt="">
+         <div>
+            <h3>Rishu</h3>
+               <span>21-01-2021</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">22 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+<section class="watch-video">
+
+   <div class="video-container">
+      <div class="video">
+         <video src="images/vid-9.mp4" controls poster="images/thumb-9.png" id="video"></video>
+      </div>
+      <h3 class="title">Complete React Tutorial (part 01)</h3>
+      <div class="info">
+         <p class="date"><i class="fas fa-calendar"></i><span>30-08-2022</span></p>
+         <p class="date"><i class="fas fa-heart"></i><span>1568 likes</span></p>
+      </div>
+      <div class="tutor">
+         <img src="images/pic-10.webp" alt="">
+         <div>
+            <h3>Shruti</h3>
+               <span>30-08-2022</span>
+         </div>
+      </div>
+      <form action="" method="post" class="flex">
+         <a href="playlist.html" class="inline-btn">View Playlist</a>
+         <button><i class="far fa-heart"></i><span>Like</span></button>
+      </form>
+      <p class="description">
+         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque labore ratione, hic exercitationem mollitia obcaecati culpa dolor placeat provident porro.
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid iure autem non fugit sint. A, sequi rerum architecto dolor fugiat illo, iure velit nihil laboriosam cupiditate voluptatum facere cumque nemo!
+      </p>
+   </div>
+
+</section>
+
+<section class="comments">
+
+   <h1 class="heading">38 Comments</h1>
+
+   <form action="" class="add-comment">
+      <h3>Add Comments</h3>
+      <textarea name="comment_box" placeholder="Enter your Comment" required maxlength="1000" cols="30" rows="10"></textarea>
+      <input type="submit" value="Add Comment" class="inline-btn" name="add_comment">
+   </form>
+
+   <h1 class="heading">User Comments</h1>
+
+   <div class="box-container">
+
+      <div class="box">
+         <div class="user">
+            <img src="images/newpic-1.jpeg" alt="">
+            <div>
+               <h3>Anika</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">This is a comment from Anika</div>
+         <form action="" class="flex-btn">
+            <input type="submit" value="edit comment" name="edit_comment" class="inline-option-btn">
+            <input type="submit" value="delete comment" name="delete_comment" class="inline-delete-btn">
+         </form>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Keshav</h3>
+               <span>19-11-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Awesome tutorial!
+            Keep going!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-1.jpg" alt="">
+            <div>
+               <h3>Simran</h3>
+               <span>22-10-2023</span>
+            </div>
+         </div>
+         <div class="comment-box">Amazing way of teaching!
+            Thank you so much!
+         </div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-2.jpg" alt="">
+            <div>
+               <h3>Kudrat</h3>
+               <span>11-01-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Loved it, thanks for the tutorial!</div>
+      </div>
+
+      <div class="box">
+         <div class="user">
+            <img src="images/student-5.jpeg" alt="">
+            <div>
+               <h3>Raghav</h3>
+               <span>29-10-2024</span>
+            </div>
+         </div>
+         <div class="comment-box">Thanks for the tutorial!
+
+            How to download source code file?
+         </div>
+      </div>
+
+   </div>
+
+</section>
+
+
+<!-- custom js file link  -->
+<script src="js/script.js"></script>
+   
+</body>
+</html>
